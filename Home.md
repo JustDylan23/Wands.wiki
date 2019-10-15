@@ -1,10 +1,5 @@
 # Welcome to the Wands wiki!
-* test
-* test
-1. test
-2. test
+* getting started
+* how to use the plugin
 [test](#test)
-
-
-```
 # test
