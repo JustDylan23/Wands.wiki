@@ -1,6 +1,6 @@
 Welcome to the Wands wiki!
 [test](#test)
-```
+```java
 package me.dylan.wands.spell.types;
 
 import me.dylan.wands.spell.accessories.KnockBack;
