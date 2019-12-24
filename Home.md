@@ -5,8 +5,9 @@
     - [Basic interaction](#basic-interaction)
     - [Cooldown](#cooldown)
     - [Combat](#combat)
+    - [Custom Wands](#custom-wands)
 # Commands and Permissions
-_note: all commands support autocompletion to support you_
+_note: if you can't figuire out how a command woks you can rely on the error messages and autocompletion_
 - /wands <arguments>
     - permission: wands.command
     - description: The main command for the wands plugin.
@@ -46,15 +47,19 @@ _note: all commands support autocompletion to support you_
 ```
 cooldown = global cooldown + spell specific cooldown
 ```
-- **When the global cooldown is set to 0 then the entire cooldown system will be disabled**
+- **When the global cooldown is set to 0 then the entire cooldown system will be disabled**.
 ## Combat
-- This plugin can in no way do any block damage to your world
+- This plugin can in no way do any block damage to your world.
 - All players that have a wand can use it unless you set it to require permission.
-- You can obtain a wand by using /wands get
-- The damage that the wands deal is reduced by wearing armor and by enchanting it with protection
-- The amount of damage that is dealth when the user wears armor is calculated using the following calculation
+- You can obtain a wand by using /wands get.
+- The damage that the wands deal is reduced by wearing armor and by enchanting it with protection.
+- The amount of damage that is dealth when the user wears armor is calculated using the following calculation.
 ```
 armor damage reduction = 1 - (1.75 * armor) / 100.0D
 final damage = round((original damage * armor damage reduction) * 10.0D) / 10.0D
 ```
 - The plugin doesn't calculate the damage reduction for protection on armor since Minecraft handles this.
+## Custom Wands
+- You can create your own wands by doing `/createwands <name>`.
+- To add spells to this wand you can use `/bind <spell>`, simply let the tabcompleter autocomplete the last argument.
+- You can safely rename any wand yourself or via a plugin without breaking them.
