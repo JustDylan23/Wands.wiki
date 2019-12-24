@@ -2,6 +2,9 @@
 ## Contents
 - [Commands and Permissions](#commands-and-permissions)
 - [Usage Wands](#usage-wands)
+    - [Basic interaction](#basic-interaction)
+    - [Cooldown](#cooldown)
+    - [Combat](#combat)
 # Commands and Permissions
 _note: all commands support autocompletion to support you_
 - /wands <arguments>
