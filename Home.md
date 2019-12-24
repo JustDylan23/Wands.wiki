@@ -63,3 +63,4 @@ final damage = round((original damage * armor damage reduction) * 10.0D) / 10.0D
 - You can create your own wands by doing `/createwands <name>`.
 - To add spells to this wand you can use `/bind <spell>`, simply let the tabcompleter autocomplete the last argument.
 - You can safely rename any wand yourself or via a plugin without breaking them.
+- To remove a spell you can use `/unbind <spell>`, the autocompleter will show the spells that are binded to the held wand
