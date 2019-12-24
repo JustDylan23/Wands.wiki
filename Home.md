@@ -3,14 +3,35 @@
 - [Commands and Permissions](#commands-and-permissions)
 - [Usage Wands](#usage-wands)
 # Commands and Permissions
+_note: all commands support autocompletion to support you_
 - /wands <arguments>
+    - permission: wands.command
+    - description: The main command for the wands plugin.
+    - alias: wd
 - /createwand <name>
+    - permission: wands.create
+    - description: Transforms held item into a wand.
+    - alias: cw
 - /clearwand
+    - permission: wands.clear
+    - description: Transforms wand into normal item.
+    - alias: clw
 - /bind <spell name>
+    - permission: wands.bind
+    - description: Binds spells to the held wand.
 - /bindall
+    - permission: wands.bind
+    - description: Binds all spells to the held wand.
 - /unbind <spell name>
+    - permission: wands.unbind
+    - description: Unbinds spells from the held wand.
 - /unbindall
+    - permission: wands.unbind
+    - description:
 - /tweakcooldown <spell> [integer]
+    - permission: wands.tweakcooldown
+    - description: Unbinds spells from the held wand.
+    - alias: tc
 # Usage Wands
 ## Basic interaction
 - You can select a spell by right-clicking.
