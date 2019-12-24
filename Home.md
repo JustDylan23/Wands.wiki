@@ -1,7 +1,7 @@
 # Welcome to the Wands wiki!
 ## Contents
 - [Commands and Permissions](#commands-and-permissions)
-- [Usage Wands](#wands-usage)
+- [Usage Wands](#usage-wands)
 # Commands and Permissions
 - /wands <arguments>
 - /createwand <name>
