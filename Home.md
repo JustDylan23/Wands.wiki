@@ -1,7 +1,7 @@
 # Welcome to the Wands wiki!
 ## Contents
 - [Commands and Permissions](#commands-and-permissions)
-- [Usage Wands](#usage-wands)
+- [Usage](#usage)
     - [Basic interaction](#basic-interaction)
     - [Cooldown](#cooldown)
     - [Combat](#combat)
@@ -35,7 +35,7 @@ _note: all commands support autocompletion to support you_
     - permission: wands.tweakcooldown
     - description: Unbinds spells from the held wand.
     - alias: tc
-# Usage Wands
+# Usage
 ## Basic interaction
 - You can select a spell by right-clicking.
 - You can select your previous spell by shift + right-click
