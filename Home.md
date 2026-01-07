@@ -1,41 +1,12 @@
 # Welcome to the Wands wiki!
 ## Contents
-- [Commands and Permissions](#commands-and-permissions)
 - [Usage](#usage)
     - [Basic interaction](#basic-interaction)
     - [Cooldown](#cooldown)
     - [Combat](#combat)
     - [Custom Wands](#custom-wands)
-# Commands and Permissions
-_note: if you can't figuire out how a command woks you can rely on the error messages and autocompletion_
-- /wands <arguments>
-    - permission: wands.command
-    - description: The main command for the wands plugin.
-    - alias: wd
-- /createwand <name>
-    - permission: wands.create
-    - description: Transforms held item into a wand.
-    - alias: cw
-- /clearwand
-    - permission: wands.clear
-    - description: Transforms wand into normal item.
-    - alias: clw
-- /bind <spell name>
-    - permission: wands.bind
-    - description: Binds spells to the held wand.
-- /bindall
-    - permission: wands.bind
-    - description: Binds all spells to the held wand.
-- /unbind <spell name>
-    - permission: wands.unbind
-    - description: Unbinds spells from the held wand.
-- /unbindall
-    - permission: wands.unbind
-    - description:
-- /tweakcooldown <spell> [integer]
-    - permission: wands.tweakcooldown
-    - description: Unbinds spells from the held wand.
-    - alias: tc
+- [Commands](#commands)
+- [Permissions](#permissions)
 # Usage
 ## Basic interaction
 - You can select a spell by right-clicking.
@@ -60,7 +31,50 @@ final damage = round((original damage * armor damage reduction) * 10.0D) / 10.0D
 ```
 - The plugin doesn't calculate the damage reduction for protection on armor since Minecraft handles this.
 ## Custom Wands
-- You can create your own wands by doing `/createwands <name>`.
-- To add spells to this wand you can use `/bind <spell>`, simply let the tabcompleter autocomplete the last argument.
+- You can create your own wands by doing `/wands create <name>`.
+- To add spells to this wand you can use `/wands bind <spell>`, simply let the tabcompleter autocomplete the last argument.
 - You can safely rename any wand yourself or via a plugin without breaking them.
-- To remove a spell you can use `/unbind <spell>`, the autocompleter will show the spells that are binded to the held wand
+- To remove a spell you can use `/wands unbind <spell>`, the autocompleter will show the spells that are bound to the held wand
+
+# Commands
+_note: if you can't figuire out how a command woks you can rely on the error messages and autocompletion_
+| Command | Permission | Description | 
+|  --- | --- | --- |
+| wands get [name] | wands.get.wand | Retrieve a wand. Leave out the name argument to open a virtual inventory with all wands. |
+| wands getscroll <spell> | wands.get.scroll | Receive a scroll that can be applied to a wand. |
+| wands spells [spell] | wands.list_spells | Get a list of all the spells, or info about a specific spell. |
+| wands bind <spell> | wands.bind | Bind a spell to the held wand |
+| wands unbind <spell> | wands.bind | Unbind a spell from the held wand |
+| wands bindall | wands.bind | Bind all spells to the held wand |
+| wands unbindall | wands.bind | Unbind all spells form the held wand |
+| wands create \<name> | wands.create | Transforms the held item into a wand. The name argument supports `&` color codes, e.g.: `&cEmpire Wand`. |
+| wands rename \<name> | wands.create | Renames the held wand. The name argument supports `&` color codes, e.g.: `&cEmpire Wand`. |
+| wands inspect | wands.inspect | Lists all bound spells of the held wand. |
+| wands update check | wands.update.check | Check for updates. |
+| wands update download | wands.update.download | Download the latest update. A restart/reload will be required to automatically install it after downloading. |
+| wands settings | wands.settings | Display the values of the settings. |
+| wands enable | wands.settings.enable | Enable wand usage. |
+| wands disable | wands.settings.disable | Completely disable all wand usage. |
+| wands settings cooldown_global [amount] | wands.settings.cooldown | Adjust the cooldown that applies to all spells. Set to 0 to remove all spell cooldowns. |
+| wands settings cooldown_spell <spell> [amount] | wands.settings.cooldown | Adjust the cooldown for a specific spell on top of the global cooldown. |
+| wands settings restrict_usage <value: true\|false> | wands.settings.restrict | Limit wand usage to `wands.use` permission holders` |
+| wands settings update_notifications | wands.settings.update_notifications | Configure whether operators receive a message when a new update is available. |
+
+# Permissions
+| Permission | Description |
+| --- | --- |
+| wands.use | When wand usage is restricted via `/wands settings restrict_usage true`, this is the permission needed to use the wands. |
+| wands.get.wand | Allow access to the `/wands get [name]` command. |
+| wands.get.scroll | Allow access to the `/wands getscroll <spell>` command. |
+| wands.list_spells | Allow access to the `/wands spells [spell]` command. |
+| wands.bind | Allow access to the `/wands <action: bind\|unbind> <spell>` and `/wands <action: bindall\|unbindall>` commands. |
+| wands.create | Allow access to the `/wands <action: create\|rename> <name>` commands. |
+| wands.inspect | Allow access to the `/wands inspect` command. |
+| wands.update.check | Allow access to the `/wands update check` command. |
+| wands.update.download | Allow access to the `/wands update download` command. |
+| wands.settings | Allow access to the `/wands settings` command. |
+| wands.settings.enable | Allow access to the `/wands enable` command. |
+| wands.settings.disable | Allows access to the `/wands disable` command. |
+| wands.settings.cooldown | Allow access to the `/wands settings <type: cooldown_global\|cooldown_spell> [amount]` command. |
+| wands.settings.restrict | Allow access to the `/wands settings restrict_usage [value: true\|false]` command. |
+| wands.settings.update_notifications | Allow access to the `/wands settings update_notifications <value: true\|false>` |
