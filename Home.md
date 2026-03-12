@@ -57,7 +57,8 @@ _note: if you can't figuire out how a command woks you can rely on the error mes
 | wands disable | wands.settings.disable | Completely disable all wand usage. |
 | wands settings cooldown_global [amount] | wands.settings.cooldown | Adjust the cooldown that applies to all spells. Set to 0 to remove all spell cooldowns. |
 | wands settings cooldown_spell <spell> [amount] | wands.settings.cooldown | Adjust the cooldown for a specific spell on top of the global cooldown. |
-| wands settings restrict_usage <value: true\|false> | wands.settings.restrict | Limit wand usage to `wands.use` permission holders` |
+| wands settings restrict_usage <value: true\|false> | wands.settings.restrict | Limit wand usage to `wands.use` permission holders. |
+| wands settings block_damage <value: true\|false> | wands.settings.block_damage | Toggle whether exploding spells do block damage. |
 | wands settings update_notifications | wands.settings.update_notifications | Configure whether operators receive a message when a new update is available. |
 
 # Permissions
@@ -77,4 +78,5 @@ _note: if you can't figuire out how a command woks you can rely on the error mes
 | wands.settings.disable | Allows access to the `/wands disable` command. |
 | wands.settings.cooldown | Allow access to the `/wands settings <type: cooldown_global\|cooldown_spell> [amount]` command. |
 | wands.settings.restrict | Allow access to the `/wands settings restrict_usage [value: true\|false]` command. |
-| wands.settings.update_notifications | Allow access to the `/wands settings update_notifications <value: true\|false>` |
+| wands.settings.update_notifications | Allow access to the `/wands settings update_notifications <value: true\|false>` command. |
+| wands.settings.block_damage| Allow access to the `/wands settings block_damage <value: true\|false>` command. |
