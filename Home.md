@@ -20,7 +20,7 @@ cooldown = global cooldown + spell specific cooldown
 ```
 - **When the global cooldown is set to 0 then the entire cooldown system will be disabled**.
 ## Combat
-- This plugin can in no way do any block damage to your world.
+- This plugin can in no way do any block damage to your world unless enabled via the plugin settings.
 - All players that have a wand can use it unless you set it to require permission.
 - You can obtain a wand by using /wands get.
 - The damage that the wands deal is reduced by wearing armor and by enchanting it with protection.
